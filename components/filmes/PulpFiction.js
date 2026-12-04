@@ -1,0 +1,1 @@
+export default {poster:require('../../assets/filmes/pulp-fiction/poster.jpg'),id:'pulp-fiction',titulo:'Pulp Fiction',ano:1994,diretor:'Quentin Tarantino',genero:'Crime • Drama',cor:'#e6b75a',fundo:'#392018',sinopse:'Histórias entrelaçadas de personagens do submundo de Los Angeles formam uma narrativa marcada por encontros inesperados.'};

@@ -1,0 +1,1 @@
+export default {poster:require('../../assets/filmes/drive/poster.jpg'),id:'drive',titulo:'Drive',ano:2011,diretor:'Nicolas Winding Refn',genero:'Crime • Drama',cor:'#ec80ae',fundo:'#251522',sinopse:'Um motorista de Hollywood leva uma vida dupla e se envolve em uma situação perigosa ao tentar ajudar sua vizinha.'};

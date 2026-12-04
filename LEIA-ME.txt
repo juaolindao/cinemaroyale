@@ -1,0 +1,16 @@
+CINEMA ROYALE — projeto completo Expo Web
+Extraia o ZIP em uma nova pasta. Abra a pasta cinemaroyale no VS Code.
+No terminal integrado dessa pasta, execute:
+npm install
+npm run web
+Abra o endereço informado pelo terminal.
+Se a porta estiver ocupada, aceite outra porta.
+O letreiro web usa SVG nativo do navegador, sem react-native-svg.
+A versão nativa possui um letreiro simples de reserva.
+Não inclui node_modules: npm install baixa as dependências.
+
+Atualização: catálogo com três filmes e capas tipográficas provisórias. Os pôsteres reais não estão incluídos.
+
+Trilha original sintetizada Jazz Royale: assets/audio/jazz.mp3. Player disponível na web; clique em Ativar música.
+
+POSTERES: substitua os três arquivos poster.jpg em assets/filmes. Use JPG real, não apenas renomeie PNG. Reinicie o Expo com npx expo start --web --clear se necessário.

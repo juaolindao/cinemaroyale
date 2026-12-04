@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Cinema Royale",
+    "slug": "cinemaroyale",
+    "version": "1.0.0",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

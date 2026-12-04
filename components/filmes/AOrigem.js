@@ -1,0 +1,1 @@
+export default {poster:require('../../assets/filmes/a-origem/poster.jpg'),id:'a-origem',titulo:'A Origem',ano:2010,diretor:'Christopher Nolan',genero:'Ficção científica • Suspense',cor:'#83c9e8',fundo:'#142a3a',sinopse:'Um especialista em explorar sonhos recebe a missão de implantar uma ideia na mente de outra pessoa.'};
